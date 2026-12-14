@@ -21,10 +21,6 @@ Página da versão mais recente: [releases/latest](https://github.com/giulianola
 - **Controle de exposição (EV):** compensação de exposição ajustável, sincronizada entre celular e PC.
 - **Sem rolagem acidental:** a roda do mouse não altera mais combos e sliders.
 - **Tela preta "Sem sinal"** na webcam virtual quando o celular desconecta.
-- **Bandeja do sistema:** minimizar mantém o stream ativo; fechar no X encerra o app de vez.
-
-- **Atualização automática direta:** Android e Windows verificam o GitHub Releases, baixam a nova versão, validam o SHA-256 e aplicam com um toque.
-- **Webcam virtual em 1 clique (Windows):** o UnityCapture vem embutido; o aplicativo registra o driver (pede permissão de administrador uma vez) sem instalar nada manualmente.
 - **Preview do Android** corrigido com o aparelho na horizontal.
 
 ## Principais recursos
