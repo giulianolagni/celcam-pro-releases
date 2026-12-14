@@ -1,20 +1,26 @@
 # CelCam Pro
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-v1.0.1-2ea44f)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-v1.1.0-2ea44f)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D4?logo=windows&logoColor=white)
 
 **CelCam Pro** transforma o celular Android em uma webcam profissional para o PC. O app Android captura o vídeo com Camera2 direto, codifica em H.264 de baixa latência e transmite por USB (ADB) ou Wi-Fi para o aplicativo Desktop, que exibe o preview, controla a câmera remotamente e entrega o vídeo como webcam virtual para Zoom, Teams, OBS, Meet e similares.
 
-## Download (v1.0.1)
+## Download (v1.1.0)
 
 Página da versão mais recente: [releases/latest](https://github.com/giulianolagni/celcam-pro-releases/releases/latest)
 
 | Arquivo | Plataforma | Link direto |
 |---|---|---|
-| `CelCamPro-v1.0.1-android.apk` | Android 8.0+ | [Baixar](https://github.com/giulianolagni/celcam-pro-releases/releases/download/v1.0.1/CelCamPro-v1.0.1-android.apk) |
-| `CelCamPro-v1.0.1-windows-x64.zip` | Windows 10/11 (64 bits) | [Baixar](https://github.com/giulianolagni/celcam-pro-releases/releases/download/v1.0.1/CelCamPro-v1.0.1-windows-x64.zip) |
-| `SHA256SUMS.txt` | Verificação de integridade | [Baixar](https://github.com/giulianolagni/celcam-pro-releases/releases/download/v1.0.1/SHA256SUMS.txt) |
+| `CelCamPro-v1.1.0-android.apk` | Android 8.0+ | [Baixar](https://github.com/giulianolagni/celcam-pro-releases/releases/download/v1.1.0/CelCamPro-v1.1.0-android.apk) |
+| `CelCamPro-v1.1.0-windows-x64.zip` | Windows 10/11 (64 bits) | [Baixar](https://github.com/giulianolagni/celcam-pro-releases/releases/download/v1.1.0/CelCamPro-v1.1.0-windows-x64.zip) |
+| `SHA256SUMS.txt` | Verificação de integridade | [Baixar](https://github.com/giulianolagni/celcam-pro-releases/releases/download/v1.1.0/SHA256SUMS.txt) |
+
+## Novidades da v1.1.0
+
+- **Atualização automática direta:** Android e Windows verificam o GitHub Releases, baixam a nova versão, validam o SHA-256 e aplicam com um toque.
+- **Webcam virtual em 1 clique (Windows):** o UnityCapture vem embutido; o aplicativo registra o driver (pede permissão de administrador uma vez) sem instalar nada manualmente.
+- **Preview do Android** corrigido com o aparelho na horizontal.
 
 ## Principais recursos
 
@@ -31,17 +37,17 @@ Página da versão mais recente: [releases/latest](https://github.com/giulianola
 ## Instalação e uso rápido
 
 ### Android (APK)
-1. Baixe `CelCamPro-v1.0.1-android.apk` e copie para o celular (ou baixe direto nele).
+1. Baixe `CelCamPro-v1.1.0-android.apk` e copie para o celular (ou baixe direto nele).
 2. Permita a instalação de apps de fontes desconhecidas para o navegador ou gerenciador de arquivos usado.
 3. Abra o app, conceda as permissões de câmera e notificações e inicie a transmissão.
 
 ### Windows (ZIP)
-1. Baixe `CelCamPro-v1.0.1-windows-x64.zip` e extraia em uma pasta de sua escolha.
+1. Baixe `CelCamPro-v1.1.0-windows-x64.zip` e extraia em uma pasta de sua escolha.
 2. Execute `CelCamPro\CelCamPro.exe`. Não é necessário instalar Python.
 3. Se o Windows SmartScreen avisar, escolha "Mais informações" e "Executar assim mesmo" (o aplicativo não possui assinatura de código paga).
 
 ### Webcam virtual
-Para que Zoom, Teams, Meet e outros enxerguem o CelCam Pro como câmera, instale um driver de webcam virtual:
+No Windows, use o botão de ativar a webcam virtual no aplicativo (1 clique; o UnityCapture vem embutido e o Windows pede permissão de administrador). Alternativas manuais:
 - **OBS Studio** (Virtual Camera), ou
 - **UnityCapture**, ou
 - execute `instalar_webcam_win.ps1` (incluído na pasta `CelCamPro` do ZIP) em um PowerShell como administrador.
@@ -75,15 +81,15 @@ No preview, o **clique esquerdo** define o ponto de foco e o **clique direito** 
 ### Verificar integridade (SHA-256)
 
 ```powershell
-Get-FileHash .\CelCamPro-v1.0.1-android.apk -Algorithm SHA256
-Get-FileHash .\CelCamPro-v1.0.1-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\CelCamPro-v1.1.0-android.apk -Algorithm SHA256
+Get-FileHash .\CelCamPro-v1.1.0-windows-x64.zip -Algorithm SHA256
 ```
 
 Compare com o conteúdo de `SHA256SUMS.txt`:
 
 | Arquivo | SHA-256 |
 |---|---|
-| `CelCamPro-v1.0.1-android.apk` | `9299009b890ef35cb90d29d080a0b14970925da79218a110cb843b4b9700f646` |
-| `CelCamPro-v1.0.1-windows-x64.zip` | `d6351fe98582423d60856e061a1a42bbddd6c48415bb14a6c673c0559a74d38a` |
+| `CelCamPro-v1.1.0-android.apk` | `11f48de22ce82dface6d4a6ac137dd8df270dbefae74fe05dd96b6b149d7e2c1` |
+| `CelCamPro-v1.1.0-windows-x64.zip` | `8af5e26e7881a053e5c02a92f469194553562cfcf52542004a22abcc2448ef1d` |
 
 O APK é assinado com certificado próprio (CN=CelCam Pro). SHA-256 do certificado: `a8d6e1e1147a8ad25c85ca8069dcefb880647e9a5aadeebf021f261a811a76bd`.
