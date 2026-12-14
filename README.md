@@ -21,7 +21,7 @@ Página da versão mais recente: [releases/latest](https://github.com/giulianola
 - **Controle de exposição (EV):** compensação de exposição ajustável, sincronizada entre celular e PC.
 - **Sem rolagem acidental:** a roda do mouse não altera mais combos e sliders.
 - **Tela preta "Sem sinal"** na webcam virtual quando o celular desconecta.
-- **Preview do Android** corrigido com o aparelho na horizontal.
+- **Bandeja do sistema:** minimizar mantém o stream ativo; fechar no X encerra o app de vez.
 
 ## Principais recursos
 
